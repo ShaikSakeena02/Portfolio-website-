@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakeena Shaik | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#020617);
+    color:white;
+}
+
+/* Navbar */
+header{
+    position:fixed;
+    width:100%;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(15px);
+    padding:15px;
+    z-index:1000;
+}
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+nav a{
+    color:#38bdf8;
+    text-decoration:none;
+    position:relative;
+}
+nav a::after{
+    content:'';
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#facc15;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+nav a:hover::after{width:100%;}
+
+/* Sections */
+section{
+    padding:100px 20px;
+    text-align:center;
+}
+section:nth-child(even){
+    background:rgba(255,255,255,0.02);
+}
+
+/* Heading */
+h2{
+    margin-bottom:20px;
+}
+h2::after{
+    content:'';
+    width:60px;
+    height:3px;
+    background:#38bdf8;
+    display:block;
+    margin:10px auto;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.hero h1{font-size:3rem;}
+.typing{
+    color:#38bdf8;
+    font-size:1.5rem;
+}
+
+/* Buttons */
+.btn{
+    margin:10px;
+    padding:12px 28px;
+    border-radius:30px;
+    background:linear-gradient(45deg,#38bdf8,#6366f1);
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 15px #38bdf8;
+}
+
+/* Grid */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* Cards */
+.card{
+    background:rgba(255,255,255,0.05);
+    border-radius:20px;
+    padding:20px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+/* Skills */
+.skill-bar{
+    text-align:left;
+    max-width:400px;
+    margin:10px auto;
+}
+.bar{
+    height:8px;
+    background:#1e293b;
+    border-radius:10px;
+}
+.progress{
+    height:8px;
+    background:#38bdf8;
+    border-radius:10px;
+}
+
+/* Footer */
+footer{
+    background:#020617;
+    padding:20px;
+}
+
+/* Animation */
+.hidden{
+    opacity:0;
+    transform:translateY(30px);
+    transition:0.6s;
+}
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:600px){
+.hero h1{font-size:2rem;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#achievements">Achievements</a>
+<a href="#certifications">Certifications</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h1>Hi, I'm Sakeena Shaik</h1>
+<h2 class="typing"></h2>
+<p>Tech Learner | Web Developer</p>
+<a href="#projects" class="btn">View Projects</a>
+<a href="Sakeena_Shaik_Resume.pdf" class="btn" download>Download Resume</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="hidden">
+<h2>About Me</h2>
+<p>
+I am a Computer Science student at Geethanjali Institute of Science and Technology, passionate about web development and building user-friendly applications.
+</p>
+<p>
+I have hands-on experience in HTML, CSS, JavaScript, and Python, and I enjoy solving problems and learning new technologies.
+</p>
+<p>
+My goal is to become a skilled software developer and contribute to innovative projects.
+</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="hidden">
+<h2>Projects</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Modern responsive portfolio with animations and clean UI.</p>
+</div>
+
+<div class="card">
+<h3>Calculator Web App</h3>
+<p>Interactive calculator with real-time operations.</p>
+</div>
+
+<div class="card">
+<h3>To-Do List App</h3>
+<p>Task manager with dynamic features using JavaScript.</p>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="hidden">
+<h2>Skills</h2>
+
+<div class="skill-bar">
+<p>HTML</p>
+<div class="bar"><div class="progress" style="width:90%"></div></div>
+</div>
+
+<div class="skill-bar">
+<p>CSS</p>
+<div class="bar"><div class="progress" style="width:85%"></div></div>
+</div>
+
+<div class="skill-bar">
+<p>JavaScript</p>
+<div class="bar"><div class="progress" style="width:80%"></div></div>
+</div>
+
+<div class="skill-bar">
+<p>Python</p>
+<div class="bar"><div class="progress" style="width:75%"></div></div>
+</div>
+
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="hidden">
+<h2>Achievements</h2>
+<div class="grid">
+<div class="card"><p>Participated in coding competitions</p></div>
+<div class="card"><p>Built multiple web projects independently</p></div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="hidden">
+<h2>Certifications</h2>
+<div class="grid">
+<div class="card"><p>Python & Gen AI – Skill Arc Technologies</p></div>
+<div class="card"><p>AI, Java, DB & SQL – Infosys Springboard</p></div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="hidden">
+<h2>Education</h2>
+<p><strong>B.Tech (CSE)</strong><br>Geethanjali Institute of Science and Technology (2024–2028)</p>
+<p><strong>Intermediate (MPC)</strong><br>Narayana Jr. College (2022–2024)</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="hidden">
+<h2>Contact</h2>
+<p>Email: shaiksakeena02@gmail.com</p>
+<p><a href="https://www.linkedin.com/in/sakeena-shaik-408" target="_blank">LinkedIn</a></p>
+<p><a href="https://github.com/ShaikSakeena02" target="_blank">GitHub</a></p>
+</section>
+
+<footer>
+<p>© 2026 Sakeena Shaik</p>
+</footer>
+
+<script>
+// Typing
+const text=["Web Developer","Student","Tech Learner"];
+let i=0,j=0,current="",isDeleting=false;
+
+function type(){
+current=text[i];
+document.querySelector(".typing").textContent=current.substring(0,j);
+
+if(!isDeleting && j<current.length){j++;}
+else if(isDeleting && j>0){j--;}
+
+if(j==current.length)isDeleting=true;
+if(j==0 && isDeleting){
+isDeleting=false;
+i=(i+1)%text.length;
+}
+setTimeout(type,100);
+}
+type();
+
+// Scroll Animation
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+document.querySelectorAll('.hidden').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
